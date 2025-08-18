@@ -1,0 +1,192 @@
+.navs{
+    display: flex;
+    justify-content: space-between;
+    padding: 5px;
+    background-color: #BFD8AF;
+    padding: 30px;
+
+
+}
+.lis{
+    display: flex;
+    list-style: none;
+    column-gap: 30px;
+    margin-top: 30px;
+    justify-content: left;
+}
+.toplogo{
+    width: 250px;
+    height: 50px;
+    margin-top: 20px;
+    justify-content: center;
+
+}
+.btn{
+    background-color: #4c5849 !important;
+    color: white !important;
+    padding: 10px !important;
+}
+.search{
+    margin-top: 35px;
+    
+}
+.icons1{
+    margin-top: 35px;
+    margin-right: 10px;
+    font-size: 25px;
+    
+
+}
+.icons2{
+    font-size: 25px;
+
+}
+.watchsize{
+    height: 195px;
+    width: 160px;
+    margin-left: 60px;
+}
+.watchsize:hover{
+    transform: scale(1.1);
+    
+}
+.buy{
+    color: #6E8E59;
+}
+.off{
+    color: red;
+}
+.strik{
+    color: #BFD8AF;
+    font-size: 80%;
+}
+.bg{
+    background-color: #BFD8AF ;
+}
+
+.para{
+    text-align: justify;
+    margin-top: 130px;
+}
+.pp{
+    text-align: justify;
+}
+.bgg{
+    background-color: #CAE0BC !important ;
+    color:#4c5849 !important;
+
+}
+.bbb{
+    background-color: #99BC85!important;
+    padding: 10px;
+}
+.banner{
+    width: 100%;
+    height: 350px;
+    
+}
+.backk{
+    background-image: url(../Asset/image/fromback.png);
+    width: 100%;
+
+    
+
+}
+.liss{
+    list-style: none;
+    line-height: 180%;
+}
+.foots{
+ background-color:#4c5849 ;
+ color:#BFD8AF ;
+}
+.logobotm{
+    margin-top: 50px;
+    background-color: #BFD8AF;
+    
+}
+.foots2{
+    background-color: #BFD8AF;
+    color: #435636;
+}
+.company{
+    color: white;
+    text-decoration: none;
+}
+.lisss{
+    list-style: none;
+    display: flex;
+    column-gap: 30px;
+    
+
+}
+.imgg{
+    height: 630px;
+    width: 680px;
+}
+.imgggbck{
+    height: 500px;
+    width: 400px;
+
+    
+
+    border-radius: 50%;
+    margin-left: 70px;
+
+    
+}
+.img1{
+    position: relative;
+}
+.cont1{
+    position: absolute;
+    top: 80%;
+    right: 115px;
+}
+.cont2{
+    position: absolute;
+    top: 90%;
+    right: 280px;
+    
+}
+.cont3{
+    position: absolute;
+    top: 35%;
+    left: 95px;
+    
+    background-color: lightgray;
+}
+.cont4{
+    position: absolute;
+    color: white;
+    top: 5%;
+    left: 75px;
+    
+}
+.cont5{
+    position: absolute;
+    color: white;
+    top: 4%;
+    left: 100px;
+
+}
+.cont6{
+    position: absolute;
+    color: white;
+    top: 4%;
+    left: 40px;
+
+}
+.cont7{
+    position: absolute;
+    color: white;
+    top: 4%;
+    left: 100px;
+}
+.cont8{
+    position: absolute;
+    color: white;
+    top: 30%;
+    left: 15px;
+
+}
